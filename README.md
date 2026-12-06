@@ -24,7 +24,7 @@ This is a learning project built to practise Biopython, pandas and scikit-learn 
 3. Convert each genome into a fixed-length numeric vector of 4-mer frequencies.
 4. Build a feature matrix `X` and label vector `y`.
 5. Train a Random Forest with scikit-learn.
-6. Evaluate it honestly.
+6. Evaluation.
 ---
  
 ## Repository structure
